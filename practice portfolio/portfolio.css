@@ -1,0 +1,124 @@
+.name{
+    color: #d03f3f;
+    display: inline;
+}
+ul{
+    display: inline;
+    float:right;
+    word-spacing: 15px;
+}
+li{
+   list-style-type: none;
+   display: inline;
+}
+
+.welcome{
+
+font-size: 50px;
+  font-family: "Stack Sans Headline", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+    color: #d03f3f;
+}
+.maincontent{
+    display: flex;
+    width: 100%;
+    padding-top: 40px;
+    padding: 40px;
+    color: #68141f;
+   
+}
+.textcontent{
+    width:50%;
+    color: #68141f;
+}
+.image{
+    width: 50%;
+}
+.row{
+    display:flex;
+    width: 100%;
+    padding: 20px;
+}
+.colm1{
+    width:50%
+}
+.colm2{
+    width: 50%;
+    color: #68141f;
+    font-size: 30px;
+}
+    
+.content1{
+  font-family: "Asap", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:;
+    
+font-size:25px;
+
+}
+.content2{
+      font-family: "Asap", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:;
+    
+font-size:25px;
+}
+.aboutme{
+        font-family: "Asap", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:;
+    
+font-size:25px;
+}
+.form{
+    font-family: "Asap", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:;
+    
+font-size:25px;
+}
+.button{
+   padding: 10px;
+    background-color: #d03f3f;
+    color: aliceblue;
+    border: #d03f3f;
+}
+.line{
+    width:100%;
+   border:1px solid #d03f3f ;
+    
+}
+.icons{
+    word-spacing: 20px;
+}
+.bx{
+    border:1px solid #68141f;
+    border-radius: 10px;
+    font-size: 20px;
+    word-spacing: 20px;
+}
+*{
+    background-color: rgb(229, 207, 179);
+}
+.form{
+    color: #68141f;
+}
+.intro{
+    font-size: 40px;
+  font-family: "Stack Sans Headline", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+    color: #d03f3f;
+}
+}
